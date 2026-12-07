@@ -3,9 +3,9 @@
 
 import PackageDescription
 
-let githubReleaseDir = "1.3.1"
-let sdkVersion = "1.3.1"
-let sdkZipfileChecksum = "82f9e02b9cafaef25ca2bbf5ebecc817e4636c028187a47e0a4b224c76ffe5cb"
+let githubReleaseDir = "1.3.2"
+let sdkVersion = "1.3.2"
+let sdkZipfileChecksum = "89ad91872caa1d3e66182d5b95abf7b5ba90a5080852b6143798650a5c15b97b"
 
 let package = Package(
     name: "MopinionSDK",
